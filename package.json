@@ -2,7 +2,7 @@
   "name": "client-app",
   "version": "0.0.0",
   "scripts": {
-    "ng15": "ng",
+    "ng15": "ng serve",
     "start": "ng serve",
     "build": "ng build",
     "watch": "ng build --watch --configuration development",
